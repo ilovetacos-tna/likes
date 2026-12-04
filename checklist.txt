@@ -1,0 +1,182 @@
+# =====================================================================
+# Checklist source. Run "python build.py" after editing.
+#
+# Category line:   [key] Title | Column A, Column B | options
+#   - Columns: one or two names. Default is "Your interest".
+#   - Options (third field, space-separated): cross, same, closed
+#       cross  : A's first column pairs with B's second column
+#                (Giving/Receiving, Dominant/Submissive).
+#       same   : first pairs with first, second with second.
+#       closed : category starts collapsed on the page.
+#   - If neither cross nor same: cross for two columns, same for one.
+#
+# Item line:       Label | Description (optional)
+#   - Labels must be unique across the whole file (case-insensitive).
+#   - Reorder, add, delete, or move items between categories freely.
+#   - To RENAME and keep existing answers:
+#         New label <- Old label | Description
+#     Build once; after that the "<- Old label" part can be removed.
+#   - Changing a label WITHOUT "<-" makes it a new item.
+# =====================================================================
+
+[intimacy] Intimacy & Affection | Your interest
+Cuddling
+Hugging
+Kissing (mouth) | Light kissing
+Kissing (tongue) | French kissing
+Kissing (body)
+Showering / bathing together
+Spooning | Holding your partner close from behind
+Overnights | Staying the night together
+
+[romance] Romance & Mood | Your interest
+Quickies | No foreplay or after play
+Music during sex
+Slow, sensual sex
+Date nights
+Candles / mood lighting
+Hotel getaways
+Extended trip
+
+[communication] Communication & Care | Your interest
+Dirty talk
+Sexting
+Sharing fantasies
+Checking in during sex
+Talking afterward | What worked, what didn't
+Safewords | Agreed word to slow down or stop
+Aftercare | Comfort and closeness after intense play
+
+[penisplay] Penis play | Giving, Receiving
+HJ   | Hand job, aka "Happy ending"
+CBJ  | Fellatio with a barrier
+BBBJ | Fellatio without a barrier
+Gagging | Simulating gag reflex
+BLS  | Ball licking and sucking
+Russian | Penis rubbed between woman's breasts
+
+[vagplay] Vagina play | Giving, Receiving
+Cunnilingus | Also known as DATY 
+Finger in vagina | FIV 
+Internal condom | Also known as FC or FC2
+Intercourse with condom | FS
+Barrier-free sex | Without condoms, with agreed STI testing
+
+[buttplay] Butt Play | Giving, Receiving
+DATO | Anilingus
+FIA  | Finger in anus
+Fisting | also known as Puppet Show
+Greek | Anal intercourse
+Pegging or Strap-on | Partner is penetrated with a toy or dildo
+Prostate massage | finger or toy is inserted into mans anus
+
+[finish] Finishes | Preference
+Multiple times | MSOG
+On Face | COF - Man ejaculates on partner's face
+On Back | COB - Man ejaculates on partner's back 
+On Tits | COT - Man ejaculates on partner's chest
+In Mouth | CIM - Man ejaculates in partner's mouth
+In Ass | CIA - Man ejaculates in partner's rectum
+In Vagina | CIP - Man ejaculates in partner's pussy
+Squirting | Woman ejaculates
+
+[touch] Touch & Oral | Giving, Receiving
+Massage
+Body Rub | Multiple points of contact
+Manual stimulation | Using hands on genitals
+Nipple play
+Teasing | Soft stimulation
+Edging | Bringing close to orgasm, pausing, repeating
+Face-sitting
+
+[positions] Positions | Your interest
+69 | Concurrent oral sex
+Missionary | Face to face, man on top
+Man behind | Doggie style
+Side by side | Lazy dog/spooning
+Cowgirl | Woman on top, facing partner
+Reverse Cowgirl | Woman on top, back to partner
+Standing / against a wall
+Sitting / on a lap
+Shower sex
+
+[clothing] Clothing & Looks | Wearing, Seeing on partner
+Casual
+Yoga pants/shorts
+Striptease | Slow removal of outerwear
+Lingerie
+Stockings
+Heels
+Costumes
+Leather
+Latex
+Partially clothed sex
+
+[toys] Toys | Using on partner, Used on you | closed
+Vibrators
+Dildos
+Butt plugs
+Cock rings
+
+[play] Playful & Roleplay | Your interest | closed
+Private photos / video
+Watching porn together
+Reading erotica together
+Sex games (cards, dice)
+Roleplay scenarios
+
+[others] Others & Audiences | Your interest | closed
+Threesome FMF | Two women, one man
+Threesome MFM | Two men, one woman
+Couples | Threesome, but with a couple
+Group sex | Four or more participants
+Swinging / partner swap
+Exhibitionism | Being watched
+Voyeurism | Watching others
+Semi-public sex | Risk of being seen, not actually seen
+
+[power] Power & Control | In charge (Dom), Following (Sub) | closed
+Dominant / submissive dynamic | An ongoing in-charge / following dynamic during sex
+Giving / following orders | Dom gives instructions; sub follows them
+Findom | Paypig or Financial domination, nothing expected in return
+Sugar Baby | one person receives money / gifts in exchange for intimacy
+Begging | Dom has partner beg; sub does the begging
+Praise | Dom gives praise; sub receives it ("good job")
+Verbal degradation | Dom uses consensual insults or put-downs; sub receives them
+Orgasm control | Dom decides when and how sub can orgasm
+Orgasm denial | Dom withholds orgasm; sub is kept from it
+Multiple / forced orgasms | Dom keeps bringing sub to orgasm, even past comfort
+Pet play | Dom acts as owner; sub acts as a pet (puppy, kitten, etc.)
+Service | Sub serves Dom: chores, attending, pampering
+Consensual non-consent (CNC) | Pre-negotiated "resistance" scenes; Dom overpowers, sub resists
+
+[restraint] Restraint & Senses | Doing, Receiving | closed
+Blindfolds
+Hands held down
+Light restraints | Cuffs, ties, scarves
+Rope bondage
+Gags
+Collar / leash
+Sensation play | Ice, feathers, temperature
+Sensory deprivation
+Hot wax
+Tickling
+
+[pain] Pain | Giving, Receiving | closed
+Light biting | does not leave a visible mark
+Light Scratching | does not leave a visible mark
+Scratching | May leave a visible mark
+Hickies | May leave a visible mark 
+Hair pulling
+Spanking (hand)
+Spanking (paddle)
+Nipple clamps
+Face slapping
+Choking 
+
+[fluids] Bodily Fluids | Your interest | closed
+Saliva
+Cum play
+Scat play | Poop
+Period sex | Blood
+Watersports | Urination
